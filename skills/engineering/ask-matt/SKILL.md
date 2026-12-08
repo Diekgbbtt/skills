@@ -85,6 +85,8 @@ Off the main flow entirely.
 - **`/wait-what`** — the corrective for a message that didn't land. Use it mid-conversation, inside any other skill, and the agent re-pitches what it just said with the context you were missing, in plain English, using the `CONTEXT.md` vocabulary. It works after the fact; `/grill-with-docs` is the upfront cure, because a shared language agreed early is what stops the jargon arriving at all.
 - **`/teach`** — learn a concept over multiple sessions, using the current directory as a stateful workspace.
 - **`/writing-for-agents`** — reference for writing documents agents consume: skills, AGENTS.md, pointed-at docs.
+- **`/humanize-text`** — remove the signs of AI writing from finished text: structural tells first (abstraction, hedging, monotone rhythm), vocabulary last. Model-invoked: it also fires on its own for long-form pieces, so they never read as machine-written in the first place.
+- **`/show-me`** — render the current topic as a visual: pseudocode, call trees, component trees, Mermaid diagrams, or a focused HTML artifact, always the smallest view that makes the point. Model-invoked.
 
 ## Precondition
 

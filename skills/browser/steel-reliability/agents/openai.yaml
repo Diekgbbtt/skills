@@ -1,0 +1,3 @@
+interface:
+  display_name: "Steel Reliability"
+  short_description: "Fix bot-detection and proxy issues"

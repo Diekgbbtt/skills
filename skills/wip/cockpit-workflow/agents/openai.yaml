@@ -1,0 +1,3 @@
+interface:
+  display_name: "Cockpit Workflow"
+  short_description: "Workflow graphs for worker prompts"

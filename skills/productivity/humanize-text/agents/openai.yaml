@@ -1,0 +1,3 @@
+interface:
+  display_name: "Humanize Text"
+  short_description: "Remove AI-writing patterns"

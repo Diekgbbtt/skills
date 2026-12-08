@@ -1,0 +1,1 @@
+/Users/diekgbbtt/tmux-confbase/config/cockpit-workflow-skill.md

@@ -1,0 +1,3 @@
+interface:
+  display_name: "Prompt Engineering"
+  short_description: "Write and debug LLM prompts"

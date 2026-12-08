@@ -1,0 +1,3 @@
+interface:
+  display_name: "Steel Session Debugging"
+  short_description: "Diagnose failed Steel sessions"

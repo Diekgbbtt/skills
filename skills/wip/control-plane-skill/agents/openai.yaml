@@ -1,0 +1,3 @@
+interface:
+  display_name: "Control Plane"
+  short_description: "tmux control-plane command catalog"

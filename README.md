@@ -69,6 +69,12 @@ npx skills@latest add mattpocock/skills
 
 It writes the skills into your repo as ordinary files you own and can edit. Nothing updates behind your back; pull my latest changes when you want them with `npx skills update`.
 
+Or install this repo directly as a Claude Code marketplace:
+
+```
+/plugin install mattpocock-skills --marketplace Diekgbbtt/skills
+```
+
 </details>
 
 ### 2. Run `/setup-matt-pocock-skills`
@@ -228,4 +234,6 @@ General workflow tools, not code-specific.
 **Model-invoked**
 
 - **[grilling](./skills/productivity/grilling/SKILL.md)** — Interview the user relentlessly about a plan, decision, or idea until every branch of the design tree is resolved. The reusable interview primitive behind `grill-me`, `grill-with-docs`, `triage`, `wayfinder` and `improve-codebase-architecture`.
+- **[humanize-text](./skills/productivity/humanize-text/SKILL.md)** — Remove signs of AI-generated writing from text.
+- **[show-me](./skills/productivity/show-me/SKILL.md)** — Help the user understand the current topic visually with concise diagrams, code-shape sketches, and focused HTML artifacts.
 - **[writing-for-agents](./skills/productivity/writing-for-agents/SKILL.md)** — Writing documents for agents: skills, AGENTS.md/CLAUDE.md, and any doc an agent reaches by a pointer.

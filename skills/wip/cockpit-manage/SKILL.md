@@ -1,0 +1,1 @@
+/Users/diekgbbtt/tmux-confbase/config/cockpit-manage-skill.md

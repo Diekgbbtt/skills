@@ -1,0 +1,3 @@
+interface:
+  display_name: "Cockpit Manage"
+  short_description: "Agent-fleet routing and arbitration"
