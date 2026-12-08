@@ -1,6 +1,8 @@
 ---
 name: evaluate-necessity-sufficiency
 description: "Test whether a proposed cause/mechanism is necessary and/or sufficient under controlled counterfactual or intervention comparisons."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # evaluate-necessity-sufficiency

@@ -1,6 +1,8 @@
 ---
 name: screen-evidence-multistage
 description: "Apply explicit staged inclusion/exclusion screening (title/abstract/full evidence or equivalent) with reasons and auditability."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # screen-evidence-multistage

@@ -1,6 +1,8 @@
 ---
 name: compare-pair
 description: "Execute one pairwise comparison under a specified criterion/model and return winner, confidence, and reasons."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # compare-pair

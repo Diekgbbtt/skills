@@ -1,6 +1,8 @@
 ---
 name: pairwise-ranking
 description: "Select informative comparison pairs, execute judgments, update ratings, and audit coherence until ranking resolution is sufficient."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # pairwise-ranking

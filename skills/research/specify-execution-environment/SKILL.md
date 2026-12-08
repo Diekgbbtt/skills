@@ -1,6 +1,8 @@
 ---
 name: specify-execution-environment
 description: "Specify environment variables that materially affect interpretation or reproducibility: hardware, software, data, configuration, and versioning."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # specify-execution-environment

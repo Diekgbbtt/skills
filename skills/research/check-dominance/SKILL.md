@@ -1,6 +1,8 @@
 ---
 name: check-dominance
 description: "Identify Pareto-dominated and non-dominated alternatives under strict dominance."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # check-dominance

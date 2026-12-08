@@ -1,6 +1,8 @@
 ---
 name: represent-mechanism-edge
 description: "Represent a directed mechanism edge with pathway, sign/direction, assumptions, falsifier, strength, and evidence provenance."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # represent-mechanism-edge

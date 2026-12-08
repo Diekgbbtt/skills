@@ -1,6 +1,8 @@
 ---
 name: structured-red-team
 description: "Map attack surfaces, generate attack vectors, execute probes, and aggregate weaknesses into a resilience picture."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # structured-red-team

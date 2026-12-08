@@ -1,6 +1,8 @@
 ---
 name: validate-causal-link
 description: "Audit a causal relation for clarity, existence, sufficiency, and logical completeness using CLR-style checks."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # validate-causal-link

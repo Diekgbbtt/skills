@@ -1,6 +1,8 @@
 ---
 name: analyze-future-scenarios
 description: "Construct and compare plausible future/competitive/temporal/stress scenarios and test whether the research path remains robust across them."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # analyze-future-scenarios

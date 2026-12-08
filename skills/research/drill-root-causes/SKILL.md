@@ -1,6 +1,8 @@
 ---
 name: drill-root-causes
 description: "Move from symptoms to causal structure using complementary root-cause representations and causal-validity checks."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # drill-root-causes

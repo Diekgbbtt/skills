@@ -1,6 +1,8 @@
 ---
 name: filter-false-gap
 description: "Distinguish a real knowledge gap from search failure, questions that prior work closes, and intrinsically unanswerable formulations. Prior work that touches a question without closing it leaves the gap open."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # filter-false-gap

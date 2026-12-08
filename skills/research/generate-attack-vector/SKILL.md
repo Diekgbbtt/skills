@@ -1,6 +1,8 @@
 ---
 name: generate-attack-vector
 description: "Generate a concrete executable attack/probe against a chosen threat surface."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # generate-attack-vector

@@ -1,6 +1,8 @@
 ---
 name: list-undesirable-effects
 description: "List observable undesirable effects with evidence and severity as starting points for constraint/root-cause analysis."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # list-undesirable-effects

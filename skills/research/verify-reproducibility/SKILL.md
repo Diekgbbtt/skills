@@ -1,6 +1,8 @@
 ---
 name: verify-reproducibility
 description: "Assess reproducibility across reruns/replications using the predeclared reproducibility target and suitable agreement/variance metrics."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # verify-reproducibility

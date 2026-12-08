@@ -1,6 +1,8 @@
 ---
 name: assess-evidence-saturation
 description: "Estimate marginal information gain of new evidence batches relative to the current corpus and classify continuing/near-saturation/saturated."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # assess-evidence-saturation

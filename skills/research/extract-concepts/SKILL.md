@@ -1,6 +1,8 @@
 ---
 name: extract-concepts
 description: "Extract candidate concepts from evidence with explicit source provenance and precision/recall posture."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # extract-concepts

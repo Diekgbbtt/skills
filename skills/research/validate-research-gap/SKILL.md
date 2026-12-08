@@ -1,6 +1,8 @@
 ---
 name: validate-research-gap
 description: "Test whether an apparent gap is real, persistent, and not an evidence-acquisition artifact, keeping every candidate rejected as closed on record. Tool choice is left to the host AI."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # validate-research-gap

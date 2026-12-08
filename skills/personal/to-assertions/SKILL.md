@@ -2,7 +2,8 @@
 name: to-assertions
 description: Project a spec or ticket into a catalogue of integration and end-to-end verification predicates, then mechanise them as tests in the separate integration/e2e tier - never in the red/green unit loop.
 disable-model-invocation: true
-metadata: opencode/autoinvoke: false
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # To Assertions

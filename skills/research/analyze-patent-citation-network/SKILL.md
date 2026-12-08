@@ -1,6 +1,8 @@
 ---
 name: analyze-patent-citation-network
 description: "Analyze patent citation/family relationships to identify central prior art, technological lineage, clusters, bridge patents, and citation anomalies."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # analyze-patent-citation-network

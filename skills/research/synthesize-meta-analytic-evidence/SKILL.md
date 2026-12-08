@@ -1,6 +1,8 @@
 ---
 name: synthesize-meta-analytic-evidence
 description: "Design or execute a quantitative evidence synthesis with pairwise/network/cumulative/heterogeneity/bias modes while preserving study-level quality and sensitivity logic."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # synthesize-meta-analytic-evidence

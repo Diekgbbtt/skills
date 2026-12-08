@@ -1,7 +1,8 @@
 ---
 name: ask-questions-if-underspecified
 description: Clarify requirements before implementing. Use when serious doubts arise.
-metadata: opencode/autoinvoke: false
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # Ask Questions If Underspecified

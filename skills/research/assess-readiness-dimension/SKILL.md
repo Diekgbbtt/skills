@@ -1,6 +1,8 @@
 ---
 name: assess-readiness-dimension
 description: "Assess one readiness dimension against explicit anchors/evidence."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # assess-readiness-dimension

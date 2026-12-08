@@ -1,7 +1,8 @@
 ---
 name: critical-thinking-logical-reasoning
 description: Critical thinking and logical reasoning analysis skills for when you are explicitly asked to critically analyse written content such as articles, blogs, transcripts and reports (not code).
-metadata: opencode/autoinvoke: false
+metadata:
+  opencode/autoinvoke: false
 ---
 
 The following guidelines help you think critically and perform logical reasoning.

@@ -1,6 +1,8 @@
 ---
 name: construct-input-spaces
 description: "Define the structured input spaces for conceptual blending: entities, relations, goals, constraints, and salient dynamics in each source."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # construct-input-spaces

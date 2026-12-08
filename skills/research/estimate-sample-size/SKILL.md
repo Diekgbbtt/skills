@@ -1,6 +1,8 @@
 ---
 name: estimate-sample-size
 description: "Estimate sample/repetition requirements from detectable effect, uncertainty, power/precision target, and design structure."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # estimate-sample-size

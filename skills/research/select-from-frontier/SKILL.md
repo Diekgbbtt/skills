@@ -1,6 +1,8 @@
 ---
 name: select-from-frontier
 description: "Select a preferred frontier point/portfolio and state the sacrificed alternatives/tradeoffs."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # select-from-frontier

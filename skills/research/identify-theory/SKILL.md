@@ -1,6 +1,8 @@
 ---
 name: identify-theory
 description: "Identify theories relevant to a gap and characterize their applicability. Evidence acquisition is not prescribed."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # identify-theory

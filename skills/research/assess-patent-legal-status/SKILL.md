@@ -1,6 +1,8 @@
 ---
 name: assess-patent-legal-status
 description: "Classify observed patent/legal status and flag uncertainty or jurisdiction dependence."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # assess-patent-legal-status

@@ -1,6 +1,8 @@
 ---
 name: robustness-analysis
 description: "Generate plausible model variants and test whether conclusions converge across assumption/model choices."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # robustness-analysis

@@ -1,6 +1,8 @@
 ---
 name: classify-falsification-verdict
 description: "Classify a tested claim as BROKEN, CORROBORATED, or UNFALSIFIABLE based on whether a legitimate falsifier succeeded, failed under adequate power, or cannot be specified/reached."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # classify-falsification-verdict

@@ -1,6 +1,8 @@
 ---
 name: parse-patent-claim
 description: "Parse independent/dependent claim structure, extract elements, and map claim features to technical functions/domains."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # parse-patent-claim

@@ -1,6 +1,8 @@
 ---
 name: adversarial-deliberation
 description: "Run structured attack/defense/adjudication over a claim, candidate, criterion set, or current winner. Perspective, target, escalation depth, loser-resurrection, and steelman/winner-stress modes are parameters; role execution is runtime-agnostic."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # adversarial-deliberation

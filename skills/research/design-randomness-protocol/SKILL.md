@@ -1,6 +1,8 @@
 ---
 name: design-randomness-protocol
 description: "Identify randomness sources and define seed/repetition/propagation rules sufficient for the intended reproducibility level."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # design-randomness-protocol

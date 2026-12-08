@@ -1,6 +1,8 @@
 ---
 name: decompose-components
 description: "Decompose a system into components/functions and record dependencies relevant to transformation."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # decompose-components

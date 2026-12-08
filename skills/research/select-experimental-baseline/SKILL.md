@@ -1,6 +1,8 @@
 ---
 name: select-experimental-baseline
 description: "Select fair SOTA/simple/oracle/control baselines with provenance and rationale matched to the experimental claim."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # select-experimental-baseline

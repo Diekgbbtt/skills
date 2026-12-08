@@ -1,6 +1,8 @@
 ---
 name: decompose-evaluation-metric
 description: "Decompose an evaluation metric into rewarded signals, aggregation choices, polarity, ceiling effects, and Goodhart vulnerabilities."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # decompose-evaluation-metric

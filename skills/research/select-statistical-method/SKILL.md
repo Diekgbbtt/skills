@@ -1,6 +1,8 @@
 ---
 name: select-statistical-method
 description: "Select statistical inference/estimation method from design, distribution, sample size, pairing, multiplicity, and decision objective."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # select-statistical-method

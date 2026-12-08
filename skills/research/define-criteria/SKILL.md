@@ -1,6 +1,8 @@
 ---
 name: define-criteria
 description: "Derive explicit evaluation criteria from the research objective and candidate set."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # define-criteria

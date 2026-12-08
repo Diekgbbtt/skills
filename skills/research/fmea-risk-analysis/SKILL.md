@@ -1,6 +1,8 @@
 ---
 name: fmea-risk-analysis
 description: "Enumerate failure modes, trace cause-mode-effect chains, score risk, design mitigations, and re-evaluate residual risk."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # fmea-risk-analysis

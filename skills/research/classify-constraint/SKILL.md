@@ -1,6 +1,8 @@
 ---
 name: classify-constraint
 description: "Classify constraints as hard, soft, or assumption-like after explicit identification."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # classify-constraint

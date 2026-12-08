@@ -1,6 +1,8 @@
 ---
 name: execute-probe
 description: "Execute one test/attack and record outcome, evidence, and severity. Tool use is runtime-selected."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # execute-probe

@@ -1,6 +1,8 @@
 ---
 name: assess-construct-validity
 description: "Assess whether a benchmark measures its claimed capability using content, convergent, discriminant, and confound analysis."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # assess-construct-validity

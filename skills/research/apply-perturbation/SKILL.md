@@ -1,6 +1,8 @@
 ---
 name: apply-perturbation
 description: "Apply a controlled change to an assumption, factor, component, parameter, or condition and record response."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # apply-perturbation

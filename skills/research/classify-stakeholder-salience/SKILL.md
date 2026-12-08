@@ -1,6 +1,8 @@
 ---
 name: classify-stakeholder-salience
 description: "Classify stakeholder salience using power, legitimacy, urgency, dependency, or a supplied salience schema."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # classify-stakeholder-salience

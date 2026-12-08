@@ -1,6 +1,8 @@
 ---
 name: analyze-heterogeneity
 description: "Identify clinical, methodological, and statistical heterogeneity sources and prioritize subgroup/meta-regression/outlier investigation."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # analyze-heterogeneity

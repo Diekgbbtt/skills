@@ -1,6 +1,8 @@
 ---
 name: construct-evidence-network
 description: "Construct a network-meta-analysis evidence graph and evaluate connectivity/transitivity prerequisites."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # construct-evidence-network

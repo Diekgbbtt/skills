@@ -1,6 +1,8 @@
 ---
 name: compare-hypotheses
 description: "Build an explicit comparison matrix over hypotheses, predictions, and evidence."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # compare-hypotheses

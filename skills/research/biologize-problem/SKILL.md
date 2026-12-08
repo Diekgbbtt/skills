@@ -1,6 +1,8 @@
 ---
 name: biologize-problem
 description: "Translate a target problem from implementation language into biological function/constraint language suitable for biological analogy search."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # biologize-problem

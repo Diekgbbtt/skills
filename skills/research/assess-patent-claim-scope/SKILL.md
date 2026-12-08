@@ -1,6 +1,8 @@
 ---
 name: assess-patent-claim-scope
 description: "Assess protection breadth, limiting elements, support, overlap, design-around vulnerability, and likely scope uncertainty for a patent claim without making legal conclusions beyond the evidence."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # assess-patent-claim-scope

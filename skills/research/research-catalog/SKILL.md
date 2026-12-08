@@ -1,6 +1,8 @@
 ---
 name: research-catalog
 description: "This is the v4 capability menu. It indexes exactly 51 tactics in 10 families and tells the caller when each tactic is useful."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # research-catalog

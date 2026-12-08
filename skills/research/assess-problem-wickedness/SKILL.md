@@ -1,6 +1,8 @@
 ---
 name: assess-problem-wickedness
 description: "Assess whether the problem is tame, complex, or wicked by examining stakeholder disagreement, moving boundaries, feedback, value conflict, and absence of a stable stopping rule."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # assess-problem-wickedness

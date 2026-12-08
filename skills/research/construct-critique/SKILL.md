@@ -1,6 +1,8 @@
 ---
 name: construct-critique
 description: "Construct the strongest structured attack on a claim/artifact, grounded in explicit reasons/evidence."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # construct-critique

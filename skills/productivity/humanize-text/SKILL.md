@@ -14,7 +14,8 @@ description: >
   extensive research including Wikipedia's "Signs of AI writing" guide, Alberto
   Romero's deep structural analysis, GPTZero's vocabulary research, and academic
   studies on perplexity and burstiness in human vs. AI text.
-metadata: opencode/autoinvoke: false
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # Humanize AI Text

@@ -1,6 +1,8 @@
 ---
 name: aggregate-ranking
 description: "Aggregate criterion or comparison results into an ordered recommendation under an explicit rule."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # aggregate-ranking

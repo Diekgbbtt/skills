@@ -1,6 +1,8 @@
 ---
 name: trace-patent-family
 description: "Trace priority, family membership, forward/backward citations, and continuation relationships until relevant family structure stabilizes."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # trace-patent-family

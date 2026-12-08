@@ -1,6 +1,8 @@
 ---
 name: design-data-extraction
 description: "Define a structured extraction form, field semantics, coding rules, and missing-data handling for evidence synthesis."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # design-data-extraction

@@ -1,6 +1,8 @@
 ---
 name: atomize-claim
 description: "Decompose a compound position into atomic, independently challengeable/falsifiable claims and expose implicit assumptions."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # atomize-claim

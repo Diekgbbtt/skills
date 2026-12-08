@@ -1,6 +1,8 @@
 ---
 name: challenge-assumption
 description: "Construct a strong countercase or alternative to an assumption and assess consequence if it fails."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # challenge-assumption

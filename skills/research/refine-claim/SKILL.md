@@ -1,6 +1,8 @@
 ---
 name: refine-claim
 description: "Repair a claim via scope narrowing, lemma incorporation, or decomposition while preserving explanatory power."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # refine-claim

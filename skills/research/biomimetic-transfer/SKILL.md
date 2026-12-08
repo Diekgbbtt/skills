@@ -1,6 +1,8 @@
 ---
 name: biomimetic-transfer
 description: "Reframe a problem in biological functional terms, discover organisms/systems solving analogous functions, extract the causal biological strategy, and transfer the mechanism back into the target domain."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # biomimetic-transfer

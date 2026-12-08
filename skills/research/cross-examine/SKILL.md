@@ -1,6 +1,8 @@
 ---
 name: cross-examine
 description: "Probe responses for inconsistency, logic gaps, and unsupported claims."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # cross-examine

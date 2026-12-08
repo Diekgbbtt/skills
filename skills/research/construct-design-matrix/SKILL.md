@@ -1,6 +1,8 @@
 ---
 name: construct-design-matrix
 description: "Construct a balanced/randomized/orthogonal experimental design matrix appropriate to the chosen design mode."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # construct-design-matrix

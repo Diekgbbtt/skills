@@ -1,6 +1,8 @@
 ---
 name: evaluate-scenario-robustness
 description: "Aggregate a candidate, strategy, or portfolio across explicit scenarios under a declared robust-decision rule such as worst-case score, minimax regret, maximin, threshold survival, or pivot-trigger analysis."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # evaluate-scenario-robustness

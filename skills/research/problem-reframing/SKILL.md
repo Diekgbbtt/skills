@@ -1,6 +1,8 @@
 ---
 name: problem-reframing
 description: "Change the problem representation when the current frame is limiting: dominant-frame escape, stakeholder/worldview rotation, forced perspective shifts, dialectical/polarity reframing, or abstraction/scope shifts."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # problem-reframing

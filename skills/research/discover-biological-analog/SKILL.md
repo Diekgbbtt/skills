@@ -1,6 +1,8 @@
 ---
 name: discover-biological-analog
 description: "Identify biological systems that achieve the target function under comparable constraints, without assuming surface similarity."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # discover-biological-analog

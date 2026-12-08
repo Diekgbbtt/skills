@@ -1,6 +1,8 @@
 ---
 name: audit-study-validity
 description: "Audit a study against an appropriate methodological-quality and risk-of-bias rubric; return domain-level judgments, evidence, and overall confidence."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # audit-study-validity

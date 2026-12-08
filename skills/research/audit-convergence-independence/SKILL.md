@@ -1,6 +1,8 @@
 ---
 name: audit-convergence-independence
 description: "Audit claims of independent convergence by tracing shared priors, data, framing, models, prompts, assumptions, or upstream evidence; estimate an effective independent evidence count rather than treating nominal N paths as independent."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # audit-convergence-independence

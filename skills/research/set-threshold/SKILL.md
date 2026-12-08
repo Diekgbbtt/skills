@@ -1,6 +1,8 @@
 ---
 name: set-threshold
 description: "Define a justified minimum acceptable threshold for each non-compensatory criterion."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # set-threshold

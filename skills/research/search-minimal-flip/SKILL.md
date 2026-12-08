@@ -1,6 +1,8 @@
 ---
 name: search-minimal-flip
 description: "Search for the smallest change to variables/assumptions/conditions that flips a target conclusion, decision, or causal claim."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # search-minimal-flip

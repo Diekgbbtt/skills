@@ -1,6 +1,8 @@
 ---
 name: detect-contradiction
 description: "Detect an explicit contradiction in logical derivations, claims, or evidence relations; classify whether it is formal, empirical, scope-dependent, or unresolved."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # detect-contradiction

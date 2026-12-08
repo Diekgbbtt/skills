@@ -1,6 +1,8 @@
 ---
 name: extract-biological-strategy
 description: "Extract the causal strategy/mechanism by which a biological analog achieves its function, including boundary conditions and trade-offs."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # extract-biological-strategy

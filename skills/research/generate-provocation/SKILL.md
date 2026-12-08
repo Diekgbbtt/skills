@@ -1,6 +1,8 @@
 ---
 name: generate-provocation
 description: "Generate a deliberate pattern-breaking perturbation: PO, reversal, negation, random stimulus, exaggeration, or distortion."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # generate-provocation

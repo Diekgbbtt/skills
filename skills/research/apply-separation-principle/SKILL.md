@@ -1,6 +1,8 @@
 ---
 name: apply-separation-principle
 description: "Resolve a physical contradiction by separating conflicting requirements in time, space, scale, condition, or system level."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # apply-separation-principle

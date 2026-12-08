@@ -1,6 +1,8 @@
 ---
 name: build-concept-fan
 description: "Expand a target goal into progressively broader concepts and alternative routes, then descend into new concrete approaches."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # build-concept-fan

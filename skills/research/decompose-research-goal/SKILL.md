@@ -1,6 +1,8 @@
 ---
 name: decompose-research-goal
 description: "Turn a research direction into an AND/OR goal DAG with testable leaves, dependency structure, and feasibility annotations."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # decompose-research-goal

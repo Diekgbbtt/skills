@@ -1,6 +1,8 @@
 ---
 name: detect-coverage-gap
 description: "Given an explicit coverage representation (matrix, graph, taxonomy, IP feature space), identify absent, thin, disconnected, or weakly covered regions and characterize why they matter."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # detect-coverage-gap

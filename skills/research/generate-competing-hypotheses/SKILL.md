@@ -1,6 +1,8 @@
 ---
 name: generate-competing-hypotheses
 description: "Generate mechanism-distinct explanations rather than superficial paraphrases."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # generate-competing-hypotheses

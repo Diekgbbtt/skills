@@ -1,6 +1,8 @@
 ---
 name: navigate-patent-classification
 description: "Traverse IPC/CPC-like classification neighborhoods to expand or delimit a technical patent domain."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # navigate-patent-classification

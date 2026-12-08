@@ -1,6 +1,8 @@
 ---
 name: surface-assumptions
 description: "Enumerate explicit and implicit assumptions in a claim, model, method, decision, or design."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # surface-assumptions

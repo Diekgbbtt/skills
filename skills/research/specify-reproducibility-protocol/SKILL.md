@@ -1,6 +1,8 @@
 ---
 name: specify-reproducibility-protocol
 description: "Define exact/statistical/conceptual reproduction target and the controls needed to test it."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # specify-reproducibility-protocol

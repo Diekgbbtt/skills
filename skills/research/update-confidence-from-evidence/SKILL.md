@@ -1,6 +1,8 @@
 ---
 name: update-confidence-from-evidence
 description: "Update confidence in a concept, relation, claim, or model component from new supporting/contradicting evidence with explicit rationale."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # update-confidence-from-evidence

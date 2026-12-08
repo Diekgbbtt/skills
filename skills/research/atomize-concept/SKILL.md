@@ -1,6 +1,8 @@
 ---
 name: atomize-concept
 description: "Decompose compound concepts into atomic, non-overlapping concepts while preserving parent/part relationships."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # atomize-concept

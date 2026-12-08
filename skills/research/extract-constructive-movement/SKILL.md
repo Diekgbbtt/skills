@@ -1,6 +1,8 @@
 ---
 name: extract-constructive-movement
 description: "Convert an initially absurd/destructive provocation into concrete useful directions."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # extract-constructive-movement

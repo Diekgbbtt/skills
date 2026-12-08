@@ -1,6 +1,8 @@
 ---
 name: simulate-emergent-properties
 description: "Project selected structures into a candidate blend and reason through properties, affordances, contradictions, or mechanisms that emerge only in the blend."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # simulate-emergent-properties

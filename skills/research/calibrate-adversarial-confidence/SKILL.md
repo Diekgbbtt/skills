@@ -1,6 +1,8 @@
 ---
 name: calibrate-adversarial-confidence
 description: "Track confidence in competing claims/roles across adversarial rounds and update confidence only when evidence or argument quality warrants it."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # calibrate-adversarial-confidence

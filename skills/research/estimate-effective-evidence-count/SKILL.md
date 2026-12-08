@@ -1,6 +1,8 @@
 ---
 name: estimate-effective-evidence-count
 description: "Estimate an effective number of independent evidence/reasoning paths after discounting dependence/correlation; report nominal N, dependence structure, and N_eff."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # estimate-effective-evidence-count

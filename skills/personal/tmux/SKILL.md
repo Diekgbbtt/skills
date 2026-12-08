@@ -1,7 +1,8 @@
 ---
 name: tmux
 description: Manage long-running commands in the user's current tmux session. Use when starting dev servers, watchers, background logs, or reading/interacting with named tmux panes.
-metadata: opencode/autoinvoke: false
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # Tmux Skill

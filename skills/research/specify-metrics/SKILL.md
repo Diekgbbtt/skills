@@ -1,6 +1,8 @@
 ---
 name: specify-metrics
 description: "Define primary/secondary metrics, estimands, directionality, uncertainty reporting, and decision thresholds before analysis."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # specify-metrics

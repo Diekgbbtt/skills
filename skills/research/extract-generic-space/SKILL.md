@@ -1,6 +1,8 @@
 ---
 name: extract-generic-space
 description: "Infer the shared abstract relational structure that is common across conceptual-blend input spaces."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # extract-generic-space

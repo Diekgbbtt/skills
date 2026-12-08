@@ -1,6 +1,8 @@
 ---
 name: trace-assumption-cascade
 description: "Trace downstream claims, methods, and conclusions that fail when a selected assumption is invalidated; distinguish local from cascading failure."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # trace-assumption-cascade

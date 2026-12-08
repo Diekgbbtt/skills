@@ -1,6 +1,8 @@
 ---
 name: update-cumulative-evidence
 description: "Update a cumulative evidence estimate/order as new studies or evidence blocks arrive and detect when inference changes materially over time."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # update-cumulative-evidence

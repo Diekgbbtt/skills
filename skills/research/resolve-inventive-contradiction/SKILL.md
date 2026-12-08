@@ -1,6 +1,8 @@
 ---
 name: resolve-inventive-contradiction
 description: "Turn a design or research contradiction into targeted transformations using inventive-principle and separation reasoning, then evaluate whether the transformed configuration resolves the contradiction without creating a worse one."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # resolve-inventive-contradiction

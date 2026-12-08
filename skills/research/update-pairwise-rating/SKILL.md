@@ -1,6 +1,8 @@
 ---
 name: update-pairwise-rating
 description: "Update candidate latent ratings and uncertainty from sequential pairwise outcomes using an explicitly chosen Bradley-Terry/Elo/Glicko/TrueSkill-style update model."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # update-pairwise-rating

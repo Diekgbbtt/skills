@@ -1,6 +1,8 @@
 ---
 name: decompose-research-question
 description: "Decompose a complex RQ into MECE subquestions, map dependencies, and schedule the answering order."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # decompose-research-question

@@ -1,6 +1,8 @@
 ---
 name: synthesize-literature-evidence
 description: "Build a reproducible literature evidence base. Scoping, systematic, deep, narrative, and snowball are execution modes selected from intent and budget, not separate strategy nodes."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # synthesize-literature-evidence

@@ -1,6 +1,8 @@
 ---
 name: instantiate-transfer
 description: "Turn an abstract transferred principle into a concrete target-domain design/mechanism."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # instantiate-transfer

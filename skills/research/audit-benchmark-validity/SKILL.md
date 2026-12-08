@@ -1,6 +1,8 @@
 ---
 name: audit-benchmark-validity
 description: "Treat benchmarks as scientific measurement instruments: audit construct validity, contamination, metric pathology, coverage, leaderboard dynamics, and protocol drift."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # audit-benchmark-validity

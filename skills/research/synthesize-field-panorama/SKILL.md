@@ -1,6 +1,8 @@
 ---
 name: synthesize-field-panorama
 description: "Summarize candidate fields by maturity, competition, entry barrier, tractability, and publication/opportunity structure."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # synthesize-field-panorama

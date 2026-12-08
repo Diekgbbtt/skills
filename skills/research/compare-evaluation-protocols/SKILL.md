@@ -1,6 +1,8 @@
 ---
 name: compare-evaluation-protocols
 description: "Build a protocol-difference matrix and estimate which differences can materially change measured performance."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # compare-evaluation-protocols

@@ -1,6 +1,8 @@
 ---
 name: formulate-research-question
 description: "Convert a hypothesis into a precise research question with fit-for-purpose framework, scope, feasibility, and success criteria."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # formulate-research-question

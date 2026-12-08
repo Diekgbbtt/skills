@@ -1,6 +1,8 @@
 ---
 name: extract-core-conflict
 description: "Represent a core constraint conflict in an Evaporating-Cloud-like structure with explicit assumptions on every dependency."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # extract-core-conflict

@@ -1,6 +1,8 @@
 ---
 name: scope-domain
 description: "Define ontology/model scope, inclusion boundaries, granularity, and intended use before structural extraction."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # scope-domain

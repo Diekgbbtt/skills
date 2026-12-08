@@ -1,6 +1,8 @@
 ---
 name: assess-question-quality
 description: "Audit a research question for scope and FINER-style quality; return targeted repairs."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # assess-question-quality

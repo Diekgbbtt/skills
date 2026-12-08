@@ -1,6 +1,8 @@
 ---
 name: map-research-landscape
 description: "Map candidate research fields or subfields, their maturity, competition, entry barriers, and opportunity structure. Evidence/tool acquisition is host-selected."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # map-research-landscape

@@ -1,6 +1,8 @@
 ---
 name: map-stakeholder-system
 description: "Model the research system from stakeholder and boundary perspectives: define what is inside/outside the system, identify stakeholder jobs and stakes, classify salience, and expose conflicts that alter problem framing or feasibility."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # map-stakeholder-system

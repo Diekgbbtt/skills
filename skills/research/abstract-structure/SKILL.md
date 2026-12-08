@@ -1,6 +1,8 @@
 ---
 name: abstract-structure
 description: "Remove domain surface details to expose transferable relational/mechanistic structure at a chosen abstraction level."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # abstract-structure

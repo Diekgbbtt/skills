@@ -1,6 +1,8 @@
 ---
 name: apply-question-framework
 description: "Select and instantiate a research-question schema appropriate to study type."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # apply-question-framework

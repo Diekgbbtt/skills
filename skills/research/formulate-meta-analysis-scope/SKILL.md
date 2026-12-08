@@ -1,6 +1,8 @@
 ---
 name: formulate-meta-analysis-scope
 description: "Instantiate a typed evidence question schema such as PICO/PECO for quantitative synthesis."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # formulate-meta-analysis-scope

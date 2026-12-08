@@ -1,6 +1,8 @@
 ---
 name: validate-goal-tree
 description: "Check leaf specificity, testability, coverage of the parent goal, logical completeness, and dependency consistency."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # validate-goal-tree

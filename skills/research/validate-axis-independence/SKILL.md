@@ -1,6 +1,8 @@
 ---
 name: validate-axis-independence
 description: "Test candidate dimensions pairwise for independence/redundancy; merge covarying axes and remove non-informative axes."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # validate-axis-independence

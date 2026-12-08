@@ -1,6 +1,8 @@
 ---
 name: drill-five-whys
 description: "Iteratively ask why, evidence-checking each causal step, to move from symptom toward root cause."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # drill-five-whys

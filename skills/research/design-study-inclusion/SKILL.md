@@ -1,6 +1,8 @@
 ---
 name: design-study-inclusion
 description: "Define study inclusion/exclusion criteria and explicit rules for borderline cases."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # design-study-inclusion

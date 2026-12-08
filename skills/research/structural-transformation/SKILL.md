@@ -1,6 +1,8 @@
 ---
 name: structural-transformation
 description: "Decompose a system and apply component/function transformations such as remove, substitute, combine, redistribute, divide, or reverse."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # structural-transformation

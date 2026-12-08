@@ -1,6 +1,8 @@
 ---
 name: define-objective
 description: "Formalize objectives, constraints, and tradeoff preferences for optimization."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # define-objective

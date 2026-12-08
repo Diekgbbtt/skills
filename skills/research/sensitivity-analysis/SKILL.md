@@ -1,6 +1,8 @@
 ---
 name: sensitivity-analysis
 description: "Quantify which parameters, assumptions, interactions, or uncertainties dominate the conclusion; select Morris/Sobol/perturbation/Monte-Carlo as modes."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # sensitivity-analysis

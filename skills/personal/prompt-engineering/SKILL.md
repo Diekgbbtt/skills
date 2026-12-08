@@ -7,7 +7,8 @@ description: >
   a prompt, wants help with few-shot examples, chain-of-thought, system prompts,
   prompt templates, or asks how to get better results from an LLM.
 allowed-tools: Read, Write, Edit, Glob, Grep, Bash
-metadata: opencode/autoinvoke: false
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # Prompt Engineering

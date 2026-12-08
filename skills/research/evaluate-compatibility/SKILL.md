@@ -1,6 +1,8 @@
 ---
 name: evaluate-compatibility
 description: "Evaluate logical/empirical/normative compatibility of a candidate combination and prune invalid regions."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # evaluate-compatibility

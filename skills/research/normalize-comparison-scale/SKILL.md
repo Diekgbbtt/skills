@@ -1,6 +1,8 @@
 ---
 name: normalize-comparison-scale
 description: "Normalize heterogeneous values onto a declared comparison scale while preserving direction, units, uncertainty, and the transformation rule. The normalized object may be criterion scores, resource budgets, or another comparable quantity."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # normalize-comparison-scale

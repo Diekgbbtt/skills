@@ -1,6 +1,8 @@
 ---
 name: decompose-and-or-goal
 description: "Recursively decompose a goal into an AND/OR DAG whose leaves are executable or testable subgoals."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # decompose-and-or-goal

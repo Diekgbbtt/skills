@@ -1,6 +1,8 @@
 ---
 name: trace-citation-neighborhood
 description: "Expand an evidence set through backward/forward citation chaining and terminate using explicit relevance/saturation criteria, independent of the retrieval tool used."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # trace-citation-neighborhood

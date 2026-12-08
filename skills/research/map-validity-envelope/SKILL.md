@@ -1,6 +1,8 @@
 ---
 name: map-validity-envelope
 description: "Map where a claim, method, or design remains valid by defining variation axes, probing systematic or adversarial/boundary values, detecting breakpoints, and constructing a multidimensional validity envelope. Critical-case selection is an optional inference-maximizing mode."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # map-validity-envelope

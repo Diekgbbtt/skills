@@ -1,6 +1,8 @@
 ---
 name: formulate-hypotheses
 description: "Generate testable hypotheses from theory, empirical regularity, anomaly, or explicit explanatory competition. Deductive, inductive, abductive, and competing-hypothesis generation are modes; discriminating predictions and comparison are activated in competing mode."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # formulate-hypotheses

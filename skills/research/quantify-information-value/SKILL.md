@@ -1,6 +1,8 @@
 ---
 name: quantify-information-value
 description: "Estimate the value of resolving uncertainty (e.g., EVPI/EVSI or qualitative equivalent) to prioritize which unknowns justify further evidence or experiments."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # quantify-information-value

@@ -1,6 +1,8 @@
 ---
 name: falsification-first-audit
 description: "Convert a sharp scientific claim into the cheapest decisive falsification program. Steelman the claim into a precise testable form, specify observations/computations that could break it, execute the most informative probes first, and return only BROKEN, CORROBORATED, or UNFALSIFIABLE rather than a resilience score."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # falsification-first-audit

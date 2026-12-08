@@ -1,6 +1,8 @@
 ---
 name: build-noncircularity-matrix
 description: "Cross-tabulate target theory claims/assumptions against validator assumptions and mark independent, shared, derived-from-target, or unknown dependencies."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # build-noncircularity-matrix

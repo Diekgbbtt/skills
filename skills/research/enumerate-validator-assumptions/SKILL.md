@@ -1,6 +1,8 @@
 ---
 name: enumerate-validator-assumptions
 description: "Enumerate assumptions embedded in a validator/test/sandbox, including data-generation, measurement, simulator, oracle, metric, initialization, and acceptance assumptions."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # enumerate-validator-assumptions

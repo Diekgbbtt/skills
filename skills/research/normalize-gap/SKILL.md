@@ -1,6 +1,8 @@
 ---
 name: normalize-gap
 description: "Normalize heterogeneous gap records into a comparable schema before decision operations."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # normalize-gap

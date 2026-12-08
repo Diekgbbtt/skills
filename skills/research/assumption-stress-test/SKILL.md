@@ -1,6 +1,8 @@
 ---
 name: assumption-stress-test
 description: "Surface load-bearing assumptions, classify vulnerability, challenge or perturb them, and re-check causal logic."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # assumption-stress-test

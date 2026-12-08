@@ -1,6 +1,8 @@
 ---
 name: adjust-abstraction-scope
 description: "Move a scientific object up/down in abstraction or narrow/broaden selected scope dimensions (population, mechanism, context, outcome, timeframe, system boundary) until the representation has useful explanatory and experimental leverage."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # adjust-abstraction-scope

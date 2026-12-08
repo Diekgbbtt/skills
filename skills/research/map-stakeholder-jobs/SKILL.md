@@ -1,6 +1,8 @@
 ---
 name: map-stakeholder-jobs
 description: "Represent stakeholder jobs, desired outcomes, pains, gains, dependencies, and conflicts relevant to the research target."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # map-stakeholder-jobs

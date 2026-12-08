@@ -1,6 +1,8 @@
 ---
 name: extract-evidence-record
 description: "Extract a schema-declared evidence record from a source, including methods, datasets, metrics/results, conditions, limitations, provenance, and explicitly missing/ambiguous fields."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # extract-evidence-record

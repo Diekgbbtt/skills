@@ -1,6 +1,8 @@
 ---
 name: identify-shared-priors
 description: "Trace supposedly independent evidence/reasoning paths to shared priors, datasets, models, prompts, framings, assumptions, or upstream sources that induce correlated errors."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # identify-shared-priors

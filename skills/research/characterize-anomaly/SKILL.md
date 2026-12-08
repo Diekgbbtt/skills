@@ -1,6 +1,8 @@
 ---
 name: characterize-anomaly
 description: "Precisely characterize an anomaly by contrasting observation with expectation, quantifying deviation where possible, recording conditions, and excluding obvious/trivial explanations before generating hypotheses."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # characterize-anomaly

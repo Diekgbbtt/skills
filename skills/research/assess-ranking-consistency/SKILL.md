@@ -1,6 +1,8 @@
 ---
 name: assess-ranking-consistency
 description: "Audit pairwise/ranking coherence and identify inconsistent cycles/triads."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # assess-ranking-consistency

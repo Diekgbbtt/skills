@@ -1,6 +1,8 @@
 ---
 name: define-analysis-dimensions
 description: "Identify approximately independent dimensions/axes that span the relevant problem, design, or validity space and define their semantics."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # define-analysis-dimensions

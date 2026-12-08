@@ -1,6 +1,8 @@
 ---
 name: audit-structural-equivalence
 description: "Audit a claimed isomorphism/equivalence by constructing an explicit mapping, testing which structures/operations/invariants are preserved, searching counterexamples, and downgrading the claim to the strongest defensible relation when full isomorphism fails."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # audit-structural-equivalence

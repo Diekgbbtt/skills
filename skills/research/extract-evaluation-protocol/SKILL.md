@@ -1,6 +1,8 @@
 ---
 name: extract-evaluation-protocol
 description: "Extract evaluation-protocol elements from a source and mark unstated or ambiguous parameters."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # extract-evaluation-protocol

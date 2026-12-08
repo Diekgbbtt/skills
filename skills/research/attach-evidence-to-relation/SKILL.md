@@ -1,6 +1,8 @@
 ---
 name: attach-evidence-to-relation
 description: "Attach supporting or contradicting evidence to a specific claim/relation with quality, directness, and independence metadata."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # attach-evidence-to-relation

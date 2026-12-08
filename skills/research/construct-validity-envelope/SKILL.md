@@ -1,6 +1,8 @@
 ---
 name: construct-validity-envelope
 description: "Synthesize multi-axis breakpoints into a multidimensional statement of where a claim/method remains valid."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # construct-validity-envelope

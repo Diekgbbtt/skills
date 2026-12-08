@@ -1,6 +1,8 @@
 ---
 name: design-discriminating-prediction
 description: "Construct a prediction that yields different outcomes under competing hypotheses."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # design-discriminating-prediction

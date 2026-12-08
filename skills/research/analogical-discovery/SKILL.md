@@ -1,6 +1,8 @@
 ---
 name: analogical-discovery
 description: "Abstract relational structure from source domains, map it to the target, validate depth, and instantiate transferable mechanisms."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # analogical-discovery

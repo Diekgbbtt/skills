@@ -1,6 +1,8 @@
 ---
 name: evaluate-scenario-impact
 description: "Evaluate a fixed candidate, research path, or portfolio under one explicit scenario using stable criteria and return impact, tradeoffs, and failure triggers."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # evaluate-scenario-impact

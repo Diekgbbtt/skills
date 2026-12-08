@@ -1,6 +1,8 @@
 ---
 name: counterfactual-causal-analysis
 description: "Intervene on factors, construct counterfactual worlds, test necessity/sufficiency, and identify load-bearing causal factors."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # counterfactual-causal-analysis

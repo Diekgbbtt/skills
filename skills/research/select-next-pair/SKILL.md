@@ -1,6 +1,8 @@
 ---
 name: select-next-pair
 description: "Select the next comparison pair to maximize expected information gain."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # select-next-pair

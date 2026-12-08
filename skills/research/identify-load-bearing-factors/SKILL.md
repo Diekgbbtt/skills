@@ -1,6 +1,8 @@
 ---
 name: identify-load-bearing-factors
 description: "Identify factors/assumptions/uncertainties whose change most strongly controls the conclusion."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # identify-load-bearing-factors

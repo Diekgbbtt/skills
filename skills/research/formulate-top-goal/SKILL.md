@@ -1,6 +1,8 @@
 ---
 name: formulate-top-goal
 description: "Formalize a research goal as an outcome, desired effect, and explicit constraints."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # formulate-top-goal

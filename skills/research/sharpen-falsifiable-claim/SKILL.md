@@ -1,6 +1,8 @@
 ---
 name: sharpen-falsifiable-claim
 description: "Steelman a claim into its strongest precise, bounded, testable form while making hidden quantifiers, scope, mechanisms, and commitments explicit."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # sharpen-falsifiable-claim

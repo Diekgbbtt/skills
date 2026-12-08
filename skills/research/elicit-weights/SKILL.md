@@ -1,6 +1,8 @@
 ---
 name: elicit-weights
 description: "Produce a normalized criterion-weight vector using a selected elicitation method."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # elicit-weights

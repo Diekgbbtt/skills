@@ -1,6 +1,8 @@
 ---
 name: extract-causal-structure
 description: "Extract causal structure from source material at requested granularity: individual causal claims, ordered mechanism chains, mediators, assumptions, and stated boundary conditions."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # extract-causal-structure

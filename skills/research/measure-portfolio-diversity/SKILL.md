@@ -1,6 +1,8 @@
 ---
 name: measure-portfolio-diversity
 description: "Quantify portfolio diversity/coverage across declared feature, mechanism, domain, or failure-mode dimensions and expose concentration/niche collapse."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # measure-portfolio-diversity

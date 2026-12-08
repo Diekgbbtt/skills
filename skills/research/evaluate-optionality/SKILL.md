@@ -1,6 +1,8 @@
 ---
 name: evaluate-optionality
 description: "Evaluate the value of staging, deferral, reversible commitment, and information-gathering options under uncertainty; return decision-relevant option value and trigger conditions."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # evaluate-optionality

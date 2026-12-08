@@ -1,6 +1,8 @@
 ---
 name: identify-dominant-frame
 description: "Identify the dominant framing/paradigm or governing variable constraining the current problem representation."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # identify-dominant-frame

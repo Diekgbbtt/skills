@@ -1,6 +1,8 @@
 ---
 name: estimate-performance-headroom
 description: "Estimate practical/human/theoretical ceilings and remaining performance headroom under stated assumptions."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # estimate-performance-headroom

@@ -1,6 +1,8 @@
 ---
 name: project-future-reality
 description: "Project the downstream consequences of a proposed constraint-breaking intervention and detect new undesirable effects."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # project-future-reality

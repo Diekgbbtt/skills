@@ -1,6 +1,8 @@
 ---
 name: predict-competitive-move
 description: "Predict plausible competitor research moves, timing, and preemption/priority risk with explicit assumptions."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # predict-competitive-move

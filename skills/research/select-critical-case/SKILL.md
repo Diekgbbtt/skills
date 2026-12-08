@@ -1,6 +1,8 @@
 ---
 name: select-critical-case
 description: "Select most-likely, least-likely, or otherwise inference-maximizing cases that can decisively support/refute a claim under explicit case-selection logic."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # select-critical-case

@@ -1,6 +1,8 @@
 ---
 name: classify-simplicity-evidence
 description: "Classify simplicity/compression as earned, weak, or decorative based on whether it forbids alternatives, compresses independent facts, or merely renames/repackages them."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # classify-simplicity-evidence

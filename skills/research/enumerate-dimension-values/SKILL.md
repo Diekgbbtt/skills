@@ -1,6 +1,8 @@
 ---
 name: enumerate-dimension-values
 description: "Enumerate meaningful values/levels for a dimension or factor. Mode controls representative, experimental, boundary, pathological, or adversarial coverage."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # enumerate-dimension-values

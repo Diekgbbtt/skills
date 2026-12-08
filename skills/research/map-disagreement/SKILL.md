@@ -1,6 +1,8 @@
 ---
 name: map-disagreement
 description: "Represent where perspectives/arguments agree, disagree, and why."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # map-disagreement

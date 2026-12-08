@@ -1,6 +1,8 @@
 ---
 name: audit-data-contamination
 description: "Audit train/test leakage, memorization artifacts, temporal leakage, and disclosure pathways that can invalidate evaluation."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # audit-data-contamination

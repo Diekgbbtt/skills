@@ -1,6 +1,8 @@
 ---
 name: enumerate-failure-modes
 description: "Convert functions/process steps/scenarios into explicit failure modes."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # enumerate-failure-modes

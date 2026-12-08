@@ -1,6 +1,8 @@
 ---
 name: adjudicate-exchange
 description: "Evaluate competing arguments against stated criteria and produce a reasoned verdict with uncertainty."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # adjudicate-exchange

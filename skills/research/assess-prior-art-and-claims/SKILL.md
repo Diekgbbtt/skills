@@ -1,6 +1,8 @@
 ---
 name: assess-prior-art-and-claims
 description: "Assess novelty/prior art and claim scope by decomposing claims, tracing relevant families, and checking status/provenance."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # assess-prior-art-and-claims

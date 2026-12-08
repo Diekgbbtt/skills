@@ -1,6 +1,8 @@
 ---
 name: map-dependencies
 description: "Construct a dependency graph and identify cycles, critical paths, and parallelizable branches."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # map-dependencies

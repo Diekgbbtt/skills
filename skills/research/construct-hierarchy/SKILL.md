@@ -1,6 +1,8 @@
 ---
 name: construct-hierarchy
 description: "Construct an acyclic is-a/part-of/instance-of hierarchy with explicit roots, depth, and transitivity constraints."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # construct-hierarchy

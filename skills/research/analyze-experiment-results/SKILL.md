@@ -1,6 +1,8 @@
 ---
 name: analyze-experiment-results
 description: "Interpret completed experimental outputs after host/runtime execution using pre-declared statistical tests, effect/uncertainty estimates, reproducibility checks, and calibrated synthesis."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # analyze-experiment-results

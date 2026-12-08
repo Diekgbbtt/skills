@@ -1,6 +1,8 @@
 ---
 name: decompose-global-sensitivity
 description: "Estimate global main effects and interactions across uncertain inputs using screening/decomposition methods such as Morris→Sobol or an equivalent supplied method."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # decompose-global-sensitivity

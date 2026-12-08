@@ -1,6 +1,8 @@
 ---
 name: identify-variables
 description: "Identify relevant variables/factors and annotate functional roles."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # identify-variables

@@ -1,6 +1,8 @@
 ---
 name: transform-component
 description: "Apply an explicit structural/function operator such as remove, substitute, combine, divide, redirect, redistribute, or reverse."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # transform-component

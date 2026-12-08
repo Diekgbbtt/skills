@@ -1,6 +1,8 @@
 ---
 name: construct-defense
 description: "Construct the strongest defensible case while acknowledging valid weaknesses."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # construct-defense

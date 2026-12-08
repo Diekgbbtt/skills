@@ -1,6 +1,8 @@
 ---
 name: apply-veto-filter
 description: "Eliminate alternatives that violate any hard threshold and report the exact violation."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # apply-veto-filter

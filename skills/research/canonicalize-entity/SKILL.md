@@ -1,6 +1,8 @@
 ---
 name: canonicalize-entity
 description: "Resolve aliases and near-duplicates into canonical entities while preserving provenance and rejecting false merges; entity schema is configurable."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # canonicalize-entity

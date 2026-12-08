@@ -1,6 +1,8 @@
 ---
 name: enumerate-combinations
 description: "Construct combinations across dimensions/values without prematurely judging them."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # enumerate-combinations

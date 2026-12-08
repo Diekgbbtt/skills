@@ -1,6 +1,8 @@
 ---
 name: decompose-ishikawa
 description: "Build an Ishikawa-style causal decomposition across relevant cause families."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # decompose-ishikawa

@@ -1,6 +1,8 @@
 ---
 name: assess-system-boundary
 description: "Define and challenge the system boundary: what actors, processes, externalities, timescales, and value assumptions are included or excluded."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # assess-system-boundary

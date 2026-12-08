@@ -1,6 +1,8 @@
 ---
 name: structured-consensus
 description: "Map disagreement, iterate evidence/argument refinement, and terminate with an output contract containing stable consensus, unresolved disagreements, confidence/probabilities, and threshold/stop rationale."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # structured-consensus

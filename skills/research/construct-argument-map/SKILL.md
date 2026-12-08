@@ -1,6 +1,8 @@
 ---
 name: construct-argument-map
 description: "Atomize claims, expose premises and counterclaims, attach evidence/defeaters, score claim strength, and construct an inspectable argument graph independent of storage format."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # construct-argument-map

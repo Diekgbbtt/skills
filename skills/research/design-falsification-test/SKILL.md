@@ -1,6 +1,8 @@
 ---
 name: design-falsification-test
 description: "Specify a concrete observation, computation, intervention, counterexample, or measurement that would count against the sharpened claim, prioritizing cheap high-information tests."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # design-falsification-test

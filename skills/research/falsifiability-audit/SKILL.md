@@ -1,6 +1,8 @@
 ---
 name: falsifiability-audit
 description: "Gate a hypothesis on falsifiability, operational definition, and boundary conditions; can be entered from any hypothesis-generation path."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # falsifiability-audit

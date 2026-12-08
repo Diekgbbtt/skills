@@ -1,6 +1,8 @@
 ---
 name: probe-benchmark-artifact
 description: "Probe whether benchmark performance can be explained by shortcuts, artifacts, leakage, annotation cues, metric gaming, or non-target capabilities."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # probe-benchmark-artifact

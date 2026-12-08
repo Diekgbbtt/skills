@@ -1,6 +1,8 @@
 ---
 name: construct-perspective-set
 description: "Construct an explicit set of scientifically relevant viewpoints, roles, worldviews, stakeholder positions, or epistemic lenses to apply to the same object."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # construct-perspective-set

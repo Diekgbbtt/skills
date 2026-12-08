@@ -1,6 +1,8 @@
 ---
 name: document-counterclaim
 description: "Construct a counterclaim, identify its target claim, contradiction type, assumptions, and supporting evidence requirements."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # document-counterclaim

@@ -1,6 +1,8 @@
 ---
 name: operationalize-construct
 description: "Turn abstract variables/constructs into measurable operational definitions."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # operationalize-construct

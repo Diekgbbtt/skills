@@ -1,6 +1,8 @@
 ---
 name: reductio-counterexample-analysis
 description: "Negate claims, derive consequences, search contradictions/counterexamples, then refine scope rather than merely defend the original wording."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # reductio-counterexample-analysis

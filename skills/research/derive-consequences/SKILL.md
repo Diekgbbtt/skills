@@ -1,6 +1,8 @@
 ---
 name: derive-consequences
 description: "Trace logically valid consequences from an altered premise, provocation, or negated claim."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # derive-consequences

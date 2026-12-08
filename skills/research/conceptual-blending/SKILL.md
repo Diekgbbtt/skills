@@ -1,6 +1,8 @@
 ---
 name: conceptual-blending
 description: "Construct multiple input spaces, extract a shared generic space, selectively project structure into a blend, and simulate emergent properties that are not present in either source alone."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # conceptual-blending

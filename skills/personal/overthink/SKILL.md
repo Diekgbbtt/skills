@@ -1,7 +1,8 @@
 ---
 name: overthink
 description: "Use when the response requires complex reasoning, creativity, nuance, evaluation, decision-making, subjectivity, or communication-sensitive work. If the task is simple and the user has not manually invoked this skill, do not use it."
-metadata: opencode/autoinvoke: false
+metadata:
+  opencode/autoinvoke: false
 ---
 
 Follow this structured process to think through complex tasks.

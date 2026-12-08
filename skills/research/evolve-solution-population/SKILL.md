@@ -1,6 +1,8 @@
 ---
 name: evolve-solution-population
 description: "Maintain a diverse population of candidate solutions, mutate/recombine variants, select under explicit fitness and novelty criteria, and iterate while preserving useful niches rather than collapsing prematurely to one winner."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # evolve-solution-population

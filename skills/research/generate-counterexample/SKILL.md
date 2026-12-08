@@ -1,6 +1,8 @@
 ---
 name: generate-counterexample
 description: "Generate a concrete counterexample candidate that satisfies the target claim's stated scope while violating its conclusion or claimed structural property; record whether exclusion would be principled or ad hoc."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # generate-counterexample

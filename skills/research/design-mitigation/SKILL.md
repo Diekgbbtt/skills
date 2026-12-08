@@ -1,6 +1,8 @@
 ---
 name: design-mitigation
 description: "Design an intervention that prevents, detects, responds to, removes, or relaxes a failure mode/constraint; state residual risk and validation evidence."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # design-mitigation

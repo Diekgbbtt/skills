@@ -1,6 +1,8 @@
 ---
 name: generate-alternative-model
 description: "Generate a plausible model variant by relaxing, replacing, or generalizing assumptions."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # generate-alternative-model

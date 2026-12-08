@@ -1,6 +1,8 @@
 ---
 name: identify-critical-chain
 description: "Identify the longest/limiting dependency path while accounting for resource contention and convergence points."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # identify-critical-chain

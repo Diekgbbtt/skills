@@ -1,6 +1,8 @@
 ---
 name: select-solution-variants
 description: "Select candidate variants under fitness, novelty, constraint, and diversity criteria while avoiding premature population collapse."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # select-solution-variants

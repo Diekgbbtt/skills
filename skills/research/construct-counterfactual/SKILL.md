@@ -1,6 +1,8 @@
 ---
 name: construct-counterfactual
 description: "Construct the minimally or explicitly intervened counterfactual world required by the parent analysis."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # construct-counterfactual

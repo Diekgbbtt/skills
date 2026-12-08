@@ -1,6 +1,8 @@
 ---
 name: evaluate-falsifiability
 description: "Determine what observation would falsify a hypothesis and flag unfalsifiable formulations."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # evaluate-falsifiability

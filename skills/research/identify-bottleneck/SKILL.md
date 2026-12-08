@@ -1,6 +1,8 @@
 ---
 name: identify-bottleneck
 description: "Identify the limiting dimension or dependency currently constraining progress."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # identify-bottleneck

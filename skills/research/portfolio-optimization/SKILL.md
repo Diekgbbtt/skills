@@ -1,6 +1,8 @@
 ---
 name: portfolio-optimization
 description: "Formalize objectives/constraints, construct a Pareto frontier, stress across scenarios, and select a robust portfolio."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # portfolio-optimization

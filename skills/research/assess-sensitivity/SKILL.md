@@ -1,6 +1,8 @@
 ---
 name: assess-sensitivity
 description: "Perturb a specified input, assumption, model choice, analysis choice, or weight and measure sensitivity of a specified output; report convergence/instability, unstable regions, and dominant drivers."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # assess-sensitivity

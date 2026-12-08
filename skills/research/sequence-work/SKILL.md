@@ -1,6 +1,8 @@
 ---
 name: sequence-work
 description: "Topologically sequence dependent work while prioritizing fail-fast/high-risk branches."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # sequence-work

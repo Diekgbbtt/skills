@@ -1,6 +1,8 @@
 ---
 name: build-current-reality-tree
 description: "Build a sufficient-cause Current Reality Tree linking undesirable effects to a small root set."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # build-current-reality-tree

@@ -1,6 +1,8 @@
 ---
 name: detect-performance-discrepancy
 description: "Detect material score discrepancies for the same method/task across sources and propose likely explanatory condition differences."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # detect-performance-discrepancy

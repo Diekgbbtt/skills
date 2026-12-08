@@ -1,6 +1,8 @@
 ---
 name: construct-causal-model
 description: "Construct and validate an explicit causal model with measurable variables, mechanism edges, evidence links, feedback loops, interventions, counterevidence, and confidence."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # construct-causal-model

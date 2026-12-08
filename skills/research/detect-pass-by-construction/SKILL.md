@@ -1,6 +1,8 @@
 ---
 name: detect-pass-by-construction
 description: "Identify cases where the validator is structurally unable to reject the target because acceptance follows from assumptions copied from the target theory or construction process."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # detect-pass-by-construction

@@ -1,6 +1,8 @@
 ---
 name: audit-validator-independence
 description: "Audit whether a validator, benchmark, sandbox, or test can pass by construction because it embeds the same assumptions as the theory it claims to validate. Build a claim×validator-assumption matrix and demand at least one non-circular failure channel."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # audit-validator-independence

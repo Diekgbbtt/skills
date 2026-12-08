@@ -1,6 +1,8 @@
 ---
 name: trace-causal-chain
 description: "Trace ordered causal chains including intermediate nodes, branches, and loops with explicit because/mechanism links."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # trace-causal-chain

@@ -1,6 +1,8 @@
 ---
 name: classify-research-gap
 description: "Classify a candidate research gap by type (evidence, method, mechanism, population, theory, measurement, contradiction, boundary, translation, etc.) and record implications for next actions."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # classify-research-gap

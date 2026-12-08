@@ -1,6 +1,8 @@
 ---
 name: quantify-resource-gap
 description: "Quantify resource demand, available supply, gap, severity, and uncertainty for a research/experiment plan."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # quantify-resource-gap

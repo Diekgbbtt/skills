@@ -1,6 +1,8 @@
 ---
 name: audit-structure-consistency
 description: "Detect cycles, contradictions, orphans, type violations, and structural incoherence in a knowledge model."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # audit-structure-consistency

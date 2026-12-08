@@ -1,6 +1,8 @@
 ---
 name: crystallize-north-star
 description: "Compress the goal structure and intentionality into a specific, ambitious, achievable one-sentence research North Star."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # crystallize-north-star

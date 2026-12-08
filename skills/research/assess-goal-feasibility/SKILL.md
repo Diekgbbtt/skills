@@ -1,6 +1,8 @@
 ---
 name: assess-goal-feasibility
 description: "Cross-check goal branches against resources, obstacles, and timeline; label feasible/stretch/infeasible and propose OR alternatives."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # assess-goal-feasibility

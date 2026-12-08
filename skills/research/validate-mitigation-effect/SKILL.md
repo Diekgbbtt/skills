@@ -1,6 +1,8 @@
 ---
 name: validate-mitigation-effect
 description: "Re-run the relevant failure/adversarial test after a mitigation and verify that risk actually decreases without unacceptable new failure modes."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # validate-mitigation-effect

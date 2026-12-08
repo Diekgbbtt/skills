@@ -1,6 +1,8 @@
 ---
 name: map-coverage-space
 description: "Map a set of methods/assets/evidence items against a typed problem, capability, condition, or design space to expose redundancy, coverage structure, and the strength of support in each occupied region."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # map-coverage-space

@@ -1,6 +1,8 @@
 ---
 name: design-experiment
 description: "Translate a falsifiable hypothesis into a statistically defensible experiment. Factorial, ablation, comparison, scaling, and robustness designs are modes, not strategy nodes."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # design-experiment

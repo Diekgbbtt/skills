@@ -1,6 +1,8 @@
 ---
 name: assess-removability
 description: "Estimate whether and at what cost a constraint can be removed or relaxed."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # assess-removability

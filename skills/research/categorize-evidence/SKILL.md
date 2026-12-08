@@ -1,6 +1,8 @@
 ---
 name: categorize-evidence
 description: "Cluster an evidence corpus by theme, method, chronology, mechanism, or another declared schema."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # categorize-evidence

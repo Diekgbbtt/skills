@@ -1,6 +1,8 @@
 ---
 name: coverage-white-space-search
 description: "Map known methods against problem/parameter space and generate candidates from uncovered and weakly covered intersections. Acquisition mechanism is runtime-selected."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # coverage-white-space-search

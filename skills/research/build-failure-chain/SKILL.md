@@ -1,6 +1,8 @@
 ---
 name: build-failure-chain
 description: "Build multi-level cause -> failure mode -> effect chains and identify cascades/shared roots."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # build-failure-chain

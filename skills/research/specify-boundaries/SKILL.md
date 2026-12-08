@@ -1,6 +1,8 @@
 ---
 name: specify-boundaries
 description: "State applicability assumptions, scope, and known boundary conditions."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # specify-boundaries

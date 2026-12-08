@@ -1,6 +1,8 @@
 ---
 name: detect-feedback-loop
 description: "Detect and characterize reinforcing/balancing feedback loops, participating variables, delays, and possible breakpoints."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # detect-feedback-loop

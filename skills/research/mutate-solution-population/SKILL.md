@@ -1,6 +1,8 @@
 ---
 name: mutate-solution-population
 description: "Generate controlled variants of a solution population through mutation/recombination operators while retaining lineage and changed dimensions."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # mutate-solution-population

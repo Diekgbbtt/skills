@@ -1,6 +1,8 @@
 ---
 name: map-patent-white-space
 description: "Map protected feature combinations and identify technically meaningful, plausibly unprotected white space."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # map-patent-white-space

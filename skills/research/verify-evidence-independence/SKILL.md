@@ -1,6 +1,8 @@
 ---
 name: verify-evidence-independence
 description: "Seek independent evidence channels sufficient to determine whether a finding/gap is source-specific. No database/provider is named."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # verify-evidence-independence

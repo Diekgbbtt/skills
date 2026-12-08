@@ -1,6 +1,8 @@
 ---
 name: appreciative-reframe
 description: "Reframe a problem around functioning exceptions, existing strengths, positive deviance, and conditions under which desired behavior already occurs."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # appreciative-reframe

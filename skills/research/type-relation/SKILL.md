@@ -1,6 +1,8 @@
 ---
 name: type-relation
 description: "Classify relations among entities using an explicit relation ontology and state evidence/assumptions for the type."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # type-relation

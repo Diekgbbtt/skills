@@ -1,6 +1,8 @@
 ---
 name: map-productive-polarity
 description: "Map a persistent two-pole tension where both poles contain value: upsides/downsides of over-focusing each pole, warning signs, and practices that manage the polarity rather than falsely resolving it."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # map-productive-polarity

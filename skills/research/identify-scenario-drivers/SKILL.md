@@ -1,6 +1,8 @@
 ---
 name: identify-scenario-drivers
 description: "Identify high-impact/high-uncertainty drivers and rank them for scenario construction."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # identify-scenario-drivers

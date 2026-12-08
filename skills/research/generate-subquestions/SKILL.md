@@ -1,6 +1,8 @@
 ---
 name: generate-subquestions
 description: "Decompose a research question into MECE subquestions with coverage and independence arguments."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # generate-subquestions

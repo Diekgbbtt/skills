@@ -1,6 +1,8 @@
 ---
 name: identify-inventive-contradiction
 description: "Identify paired parameters or requirements where improving one worsens another, and distinguish technical from physical contradictions."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # identify-inventive-contradiction

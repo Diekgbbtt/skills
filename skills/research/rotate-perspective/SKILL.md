@@ -1,6 +1,8 @@
 ---
 name: rotate-perspective
 description: "Apply one perspective at a time to reinterpret the same target while holding the underlying evidence/object fixed; record changed assumptions, objectives, risks, and opportunities."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # rotate-perspective

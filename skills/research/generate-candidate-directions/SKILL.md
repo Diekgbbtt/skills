@@ -1,6 +1,8 @@
 ---
 name: generate-candidate-directions
 description: "Generate diverse candidate research fields/subfields consistent with current context while permitting deliberate boundary-crossing."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # generate-candidate-directions

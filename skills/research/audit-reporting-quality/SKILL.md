@@ -1,6 +1,8 @@
 ---
 name: audit-reporting-quality
 description: "Audit whether a research/evaluation artifact reports the information needed for interpretation and reproduction, using a domain-appropriate checklist."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # audit-reporting-quality

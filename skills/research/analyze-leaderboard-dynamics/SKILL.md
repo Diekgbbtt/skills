@@ -1,6 +1,8 @@
 ---
 name: analyze-leaderboard-dynamics
 description: "Analyze leaderboard score distributions, compression/saturation, anomalies, selective reporting, and regime shifts."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # analyze-leaderboard-dynamics

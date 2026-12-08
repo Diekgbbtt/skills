@@ -1,6 +1,8 @@
 ---
 name: calibrate-probability-forecast
 description: "Aggregate and iteratively recalibrate probabilistic forecasts, preserving uncertainty, calibration evidence, and unresolved forecaster disagreement."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # calibrate-probability-forecast

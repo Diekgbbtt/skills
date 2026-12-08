@@ -1,6 +1,8 @@
 ---
 name: detect-breakpoint
 description: "Locate the point or region where performance/validity changes regime or the claim flips."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # detect-breakpoint

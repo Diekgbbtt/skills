@@ -1,6 +1,8 @@
 ---
 name: optimize-pareto-frontier
 description: "Generate a non-dominated frontier for a multi-objective candidate/portfolio problem."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # optimize-pareto-frontier

@@ -1,6 +1,8 @@
 ---
 name: test-structure-preservation
 description: "Test whether the proposed mapping preserves the required relations/operations/invariants and actively search for a minimal counterexample to preservation."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # test-structure-preservation

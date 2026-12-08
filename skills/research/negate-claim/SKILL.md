@@ -1,6 +1,8 @@
 ---
 name: negate-claim
 description: "Produce a scope-preserving logical negation of a claim or assumption."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # negate-claim

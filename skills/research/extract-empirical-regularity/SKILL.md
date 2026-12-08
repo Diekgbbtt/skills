@@ -1,6 +1,8 @@
 ---
 name: extract-empirical-regularity
 description: "Extract a repeatable empirical pattern from observations, state its support and exceptions, and generalize cautiously without importing an unsupported mechanism."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # extract-empirical-regularity

@@ -1,6 +1,8 @@
 ---
 name: plan-effect-size
 description: "Choose effect-size estimands and required conversions/calculation rules appropriate to the outcomes and design."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # plan-effect-size

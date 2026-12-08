@@ -1,6 +1,8 @@
 ---
 name: score-fmea-risk
 description: "Score severity, occurrence, detectability, and derive action priority for a failure mode."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # score-fmea-risk

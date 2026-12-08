@@ -1,6 +1,8 @@
 ---
 name: statistical-testing
 description: "Apply the pre-declared statistical/estimation procedure and report effect size, uncertainty, model checks, and decision-relevant interpretation."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # statistical-testing

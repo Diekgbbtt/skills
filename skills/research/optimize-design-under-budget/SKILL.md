@@ -1,6 +1,8 @@
 ---
 name: optimize-design-under-budget
 description: "Given cost per run and resource budget, choose the most information-efficient feasible design while preserving essential validity constraints."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # optimize-design-under-budget

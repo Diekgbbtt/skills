@@ -1,6 +1,8 @@
 ---
 name: map-ablation-components
 description: "Map system structure into ablatable units, dependencies, legal removal/replacement operations, and expected contribution hypotheses."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # map-ablation-components

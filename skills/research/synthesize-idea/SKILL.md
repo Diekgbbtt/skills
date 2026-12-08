@@ -1,6 +1,8 @@
 ---
 name: synthesize-idea
 description: "Integrate generated fragments into a coherent candidate with mechanism, provenance, and next-test hooks."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # synthesize-idea

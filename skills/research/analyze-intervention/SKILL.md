@@ -1,6 +1,8 @@
 ---
 name: analyze-intervention
 description: "Apply an intervention/do-style graph modification and propagate predicted directional effects while recording assumptions."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # analyze-intervention

@@ -1,6 +1,8 @@
 ---
 name: mine-patent-landscape
 description: "Map a patent landscape using families, classifications, assignees, filing dynamics, quality, and technical-domain coverage without prescribing a patent provider."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # mine-patent-landscape

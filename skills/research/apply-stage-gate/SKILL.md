@@ -1,6 +1,8 @@
 ---
 name: apply-stage-gate
 description: "Apply explicit GO / HOLD / RECYCLE / KILL (or supplied) stage-gate criteria with evidence thresholds and next-step conditions."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # apply-stage-gate

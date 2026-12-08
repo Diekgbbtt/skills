@@ -1,6 +1,8 @@
 ---
 name: identify-obstacles
 description: "Enumerate obstacles that block a target goal/direction, with type, evidence, and blocking relation."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # identify-obstacles

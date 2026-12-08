@@ -1,6 +1,8 @@
 ---
 name: rank-candidates
 description: "Rank, classify, screen, or select typed candidates under explicit criteria and supplied hard constraints. Object schema and decision mode are parameters; pairwise and portfolio cases may jump to dedicated tactics."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # rank-candidates

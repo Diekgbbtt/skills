@@ -1,6 +1,8 @@
 ---
 name: select-seed-evidence
 description: "Select and rank high-information seed sources for iterative evidence expansion using quality, recency, relevance, and network position."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # select-seed-evidence

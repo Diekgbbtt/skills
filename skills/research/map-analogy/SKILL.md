@@ -1,6 +1,8 @@
 ---
 name: map-analogy
 description: "Map source structure/relations/functions to target structure and annotate match quality."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # map-analogy

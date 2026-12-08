@@ -1,6 +1,8 @@
 ---
 name: inventory-reference-items
 description: "Build a structured inventory of externally established reference items under a parent-specified schema, preserving applicability/status, key attributes, limitations, and provenance. Typical schemas include benchmark or known-solution/method family."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # inventory-reference-items

@@ -1,6 +1,8 @@
 ---
 name: explore-dimensional-space
 description: "Represent a problem/research space as validated dimensions and values, enumerate compatible combinations, and optionally map occupancy, detect gaps, prioritize regions, or synthesize candidate questions/ideas."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # explore-dimensional-space

@@ -1,6 +1,8 @@
 ---
 name: map-threat-surface
 description: "Enumerate attackable dimensions of an artifact and rate exposure/accessibility."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # map-threat-surface

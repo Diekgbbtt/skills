@@ -1,6 +1,8 @@
 ---
 name: analyze-temporal-trajectory
 description: "Analyze an ordered temporal trajectory, including persistence/narrowing/widening tests, regime changes, inflection points, and optional extrapolation with uncertainty. Entity type, window, and forecast mode are parameters."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # analyze-temporal-trajectory

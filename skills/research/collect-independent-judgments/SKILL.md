@@ -1,6 +1,8 @@
 ---
 name: collect-independent-judgments
 description: "Collect judgments/rankings from multiple genuinely independent evaluators or perspectives before exposing any peer outputs, preserving ballots and rationale for later social-choice aggregation."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # collect-independent-judgments

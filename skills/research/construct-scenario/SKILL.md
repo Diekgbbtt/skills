@@ -1,6 +1,8 @@
 ---
 name: construct-scenario
 description: "Construct a scenario across key uncertainties with explicit assumptions and plausibility. Modes include baseline/narrative, counterfactual, and extreme-but-plausible worst-case with breaking point, failure cascade, recovery assumptions, and distinguishing observables."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # construct-scenario

@@ -1,6 +1,8 @@
 ---
 name: specify-relationship
 description: "Specify direction, functional form, and theoretical basis of relationships among variables."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # specify-relationship

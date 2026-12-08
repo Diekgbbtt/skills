@@ -1,6 +1,8 @@
 ---
 name: audit-explanatory-compression
 description: "Test whether an elegant/simple explanation earns its compression by forbidding alternatives, subsuming independent facts, or making risky predictions, rather than merely relabeling observations with a compact vocabulary."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # audit-explanatory-compression

@@ -1,6 +1,8 @@
 ---
 name: run-convergence-round
 description: "Run one structured revision round that updates arguments/evidence rather than merely averaging opinions."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # run-convergence-round

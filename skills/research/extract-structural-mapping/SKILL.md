@@ -1,6 +1,8 @@
 ---
 name: extract-structural-mapping
 description: "Construct an explicit source↔target mapping over objects, relations, operations, constraints, and invariants for a claimed structural equivalence."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # extract-structural-mapping

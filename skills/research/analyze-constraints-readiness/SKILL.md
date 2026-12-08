@@ -1,6 +1,8 @@
 ---
 name: analyze-constraints-readiness
 description: "Characterize what blocks a research target: readiness dimensions, obstacles, bottlenecks, resource gaps, causal constraints, dependencies, conflicts, removability, and mitigation pathways. Depth selects lightweight triage, readiness assessment, or causal/TOC-style constraint analysis."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # analyze-constraints-readiness

@@ -1,6 +1,8 @@
 ---
 name: analyze-scaling-regime
 description: "Analyze how conclusions/performance change across scale and identify regime shifts, saturation, power-law/log-law behavior, or frontier transitions."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # analyze-scaling-regime

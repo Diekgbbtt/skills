@@ -1,6 +1,8 @@
 ---
 name: define-evidence-protocol
 description: "Define research questions, evidence scope, queries/concepts, inclusion/exclusion rules, provenance requirements, and stopping evidence for an acquisition task."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # define-evidence-protocol

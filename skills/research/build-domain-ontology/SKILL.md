@@ -1,6 +1,8 @@
 ---
 name: build-domain-ontology
 description: "Construct a tool-independent domain ontology: scope the domain, atomize concepts, type relations, build hierarchy, audit consistency, detect gaps, and refine confidence."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # build-domain-ontology

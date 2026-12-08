@@ -1,6 +1,8 @@
 ---
 name: destructive-ideation
 description: "Break fixation by surfacing assumptions and applying deliberate provocation modes (reversal, negation, random entry, exaggeration, extreme/zero-resource constraint, distortion), then extract constructive movement and synthesize candidate directions."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # destructive-ideation

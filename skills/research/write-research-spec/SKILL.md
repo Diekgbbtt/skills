@@ -1,6 +1,8 @@
 ---
 name: write-research-spec
 description: "Convert a confirmed North Star, ResearchBrief, and user constraints into an executable multi-stage Research Spec."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # write-research-spec

@@ -1,6 +1,8 @@
 ---
 name: establish-empirical-baseline
 description: "Establish a fair empirical baseline by inventorying methods, extracting comparable performance, normalizing conditions/compute, checking discrepancies, and estimating progress/headroom."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # establish-empirical-baseline

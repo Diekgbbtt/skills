@@ -1,6 +1,8 @@
 ---
 name: assess-publication-bias
 description: "Assess or plan tests for publication/reporting/time-lag/citation/language bias using appropriate diagnostics."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # assess-publication-bias

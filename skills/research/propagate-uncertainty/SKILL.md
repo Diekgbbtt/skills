@@ -1,6 +1,8 @@
 ---
 name: propagate-uncertainty
 description: "Propagate input/parameter uncertainty through a model or reasoning chain to estimate output distributions, tail behavior, and uncertainty contributions."
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # propagate-uncertainty
